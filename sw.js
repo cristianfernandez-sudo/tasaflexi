@@ -1,5 +1,5 @@
 /* TasaFlexi Service Worker */
-const CACHE = 'tasaflexi-v2.1.0';
+const CACHE = 'tasaflexi-v2.2.0';
 const SHELL = [
   './',
   './index.html',

@@ -1,4 +1,4 @@
-# TasaFlexi v2.1 · Guía de despliegue
+# TasaFlexi v2.2 · Guía de despliegue
 
 ## Qué contiene este pack
 
@@ -25,6 +25,27 @@
 - **Entrar como tasador**: cualquier nombre con el rol *Tasador*. La bandeja llega con **13 tasaciones reales con foto**, 4 pendientes, tiempos de respuesta y horquillas.
 - **Matrícula duplicada**: abre el Golf `1234 BCD` — hay dos tasaciones de ese coche (Sevilla hoy y Córdoba hace 3 meses). El captador ve el historial **sin precios** («El precio solo lo ve el tasador»); el tasador lo ve todo.
 - **Fotos**: son imágenes de coches alojadas en tu Cloudinary (`ti57iccy/tasaflexi/demo`), cargan desde cualquier dispositivo.
+
+## Novedad v2.2 · 123 tasaciones de ejemplo
+
+La demo trae ahora 123 tasaciones de 18 tiendas, en estos casos:
+
+- **Pendientes (32)**: normales de hoy, «cliente esperando en tienda», dos olvidadas desde hace más de un día, coches sin fotos en los que el tasador las pide y coches con embargo o reserva de dominio.
+- **Tasadas (82)**:
+  - negociaciones en las que el cliente pide mucho más;
+  - coches con muchos km, con daños o siniestro;
+  - eléctricos e híbridos enchufables, con la salud de la batería pendiente;
+  - horquillas corregidas tras fotos nuevas;
+  - clientes que pedían menos de lo que vale el coche;
+  - furgonetas;
+  - coches antiguos sin etiqueta o con la ITV caducada.
+- **Borradores (9)**: fichas a medias.
+- **Matrículas repetidas (8)**:
+  - coches que se vuelven a tasar meses después con más km;
+  - el mismo coche en dos tiendas a la vez;
+  - el Seat Leon `7788 KLM` y el Hyundai Tucson `2311 MZR`, que ya se tasaron antes.
+
+Los dispositivos que ya usaban la demo cargan los ejemplos nuevos solos y conservan las tasaciones que hayan creado. Los números de LEAD nuevos siguen a partir del último que haya.
 
 ## Instalar como app
 
